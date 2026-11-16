@@ -1,0 +1,11 @@
+{
+  "name": "test-video-diamondgamut",
+  "version": "1.0.0",
+  "description": "Diamond RGB Gamut Display softapp for APK.audio",
+  "type": "module",
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "author": "Anthony Kuzub",
+  "license": "MIT"
+}

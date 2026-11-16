@@ -1,0 +1,10 @@
+{
+  "name": "Diamond RGB Gamut Display",
+  "icon": "\ud83d\udc8e",
+  "group": "Test & Measurement",
+  "subGroup": "Gamut & Color",
+  "description": "Dual-triangle diamond gamut display detecting RGB gamut legal limits and out-of-gamut broadcast color errors.",
+  "app": "APK:Softapps/TEST/TEST.VIDEO.DiamondGamut/index.html",
+  "topic": "APK.audio/Test/DiamondGamut",
+  "autostart": false
+}
